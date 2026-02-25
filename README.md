@@ -10,7 +10,7 @@ API REST para gerenciamento de produtos desenvolvida com Spring Boot.
 - Spring Boot
 - Spring Data JPA
 - Maven
-- Banco de Dados (H2 ou MySQL)
+- Banco de Dados: H2 ou MySQL
 
 ---
 
@@ -19,7 +19,7 @@ API REST para gerenciamento de produtos desenvolvida com Spring Boot.
 Este projeto foi desenvolvido com o objetivo de praticar:
 
 - Criação de API REST
-- Estruturação de projeto em camadas (Controller, Service, Repository)
+- Estruturação em camadas (Controller, Service, Repository)
 - Integração com banco de dados
 - Operações CRUD (Create, Read, Update, Delete)
 
@@ -37,13 +37,13 @@ Este projeto foi desenvolvido com o objetivo de praticar:
 
 ## 🛠 Como Executar o Projeto
 
-1. Clone o repositório:
+### 1️⃣ Clone o repositório
 git clone https://github.com/ArthurHelder/controle-produtos.git
 
-2. Entre na pasta:
+### 2️⃣ Entre na pasta do projeto
 cd controle-produtos
 
-3. Execute com Maven:
+### 3️⃣ Execute com Maven
 ./mvnw spring-boot:run
 
 O projeto iniciará em:
